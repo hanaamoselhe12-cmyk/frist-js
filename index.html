@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge" />
+    <title>from</title>
+    <!-- MDB icon -->
+    <link rel="icon" href="" type="image/x-icon" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Google Fonts Roboto -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+    />
+    <!-- MDB -->
+    <link rel="stylesheet" href="css/mdb.min.css" />
+    <!---css-->
+    <style>
+body{
+background-color:#FFF8E7;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Roboto;
+}
+
+.container-form{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+width:400px;
+}
+
+h1{
+text-align:center;
+margin-bottom:20px;
+}
+</style>
+  </head>
+  <body>
+    <!-- Start your project here-->
+    
+   <div class="container-form">
+    <h1>Contact From</h1>
+    <div id="error" style="color: red;"></div>
+    <form onsubmit="return hah()" novalidate>
+  <!-- 2 column grid layout with text inputs for the first and last names -->
+  <div class="row mb-4 ">
+    <div class="col">
+      <div data-mdb-input-init class="form-outline">
+        <input type="text"id="fristname" class="form-control" />
+        <label class="form-label" for="form6Example1">First name</label>
+      </div>
+    </div>
+    <div class="col">
+      <div data-mdb-input-init class="form-outline">
+        <input type="text"id="lastname" class="form-control" />
+        <label class="form-label" for="form6Example2">Last name</label>
+      </div>
+    </div>
+  </div>
+  <!-- Email input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <input type="email"id="mail" class="form-control" />
+    <label class="form-label" for="form6Example5">Email</label>
+  </div>
+
+  <!-- Number input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <input type="number"id="phon" class="form-control" />
+    <label class="form-label" for="form6Example6">Phone</label>
+  </div>
+  <!--gender-->
+  <h6>Gender</h6>
+  <div class="form-check form-check-inline">
+  <input class="form-check-input" type="radio" name="inlineRadioOptions"id="inlineRadio1" value="option1" />
+  <label class="form-check-label" for="inlineRadio1">male</label>
+</div>
+
+<div class="form-check form-check-inline">
+  <input class="form-check-input" type="radio" name="inlineRadioOptions"id="inlineRadio2" value="option2" />
+  <label class="form-check-label" for="inlineRadio2">female</label>
+</div>
+<br><br>
+
+
+  <!-- Text input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <input type="password" id="password" class="form-control" />
+    <label class="form-label" for="form6Example3">Passwrod</label>
+  </div>
+
+  <!-- Text input -->
+  <div data-mdb-input-init class="form-outline mb-4">
+    <input type="password" id="confrimpassword" class="form-control" />
+    <label class="form-label" for="form6Example4"> Confirm Passwrod</label>
+  </div>
+
+  <!-- Submit button -->
+   <button type="submit" class="btn btn-primary">Send</button>
+</form>
+   </div>
+      
+   
+    <!-- End your project here-->
+
+    <!-- MDB -->
+    <script type="text/javascript" src="js/mdb.umd.min.js"></script>
+    <!-- Custom scripts -->
+    <script type="text/javascript" src="./js/mdb.umd.min.js"></script>
+    
+  </body>
+</html>
